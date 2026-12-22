@@ -16,21 +16,28 @@
 
 i'm a developer from germany who likes **self hosted artificial intelligence**, **automation**, **cats**, and **cybersecurity**.
 
-i hang out with the **T9 Group** ([t9.rocks](https://t9.rocks)) and help maintain **CoreHub.lol**. mostly i just write code, break things, and try to fix them before anyone notices.
+i hang out with the **T9 Group** ([t9.rocks](https://t9.rocks)). mostly i just write code, break things, and try to fix them before anyone notices.
 
 ---
 
 ### stuff i work on
 
-here are some projects i haven't abandoned yet. check out [CoreHub.lol](https://github.com/corehub-lol) for more.
+here are some projects i haven't abandoned yet.
 
-* **[CoreHub.lol](https://corehub.lol/)**
-    * an open-source collective where we dump our cool projects. it's actually pretty useful.
-    * **links:** [website](https://corehub.lol/) │ [github](https://github.com/corehub-lol)
+* **[plundr](https://github.com/T9Tuco/plundr)** · python
+    * a terminal menu that downloads movies and series with yt-dlp in the background and files them where jellyfin expects them. paste a link, pick a hoster or let it choose, close the terminal. it keeps going.
 
-* **[archvital](https://github.com/T9Tuco/archvital)**
-    * a desktop system monitor for arch, written in c++20 with qt6. cpu, memory, gpu, disks, network and tasks each get their own page, plus diagnostics and themes you can actually change. the point was something detailed enough to be useful but still calm to look at for longer than ten seconds. it's on the aur as `archvital` and `archvital-git`.
-    * **link:** [github](https://github.com/T9Tuco/archvital)
+* **[cf-post-clearance](https://github.com/T9Tuco/cf-post-clearance)** · python
+    * gets a cloudflare `cf_clearance` cookie from endpoints that only answer to POST. a rewrite of [CF-Clearance-Scraper](https://github.com/Xewdy444/CF-Clearance-Scraper) with proxy support and docker, meant for systems you own or are allowed to test.
+
+* **[alertd](https://github.com/T9Tuco/alertd)** · rust
+    * a small daemon that turns proxmox node events into quiet discord alerts. only the stuff that matters pings you, the rest stays silent. about 4 MB of ram, one binary, no database.
+
+* **[archvital](https://github.com/T9Tuco/archvital)** · c++20 / qt6
+    * a desktop system monitor for arch. cpu, memory, gpu, disks, network and tasks each get their own page, plus diagnostics and themes. on the aur as `archvital` and `archvital-git`.
+
+* **[USBunker](https://github.com/T9Tuco/USBunker)** · c++
+    * encrypts a whole usb drive into one AES-256-GCM vault file. no cloud, no account, no subscription. windows, linux appimage and aur.
 
 * **homelab**
     * a two node proxmox cluster at home, running a stack of lxc containers for dns, media, git and a few small web things. i spend way too much time in there, and most of my shell scripts exist because i broke something in it first.
@@ -43,6 +50,7 @@ here are some projects i haven't abandoned yet. check out [CoreHub.lol](https://
 <div align="center">
 <p>
   <strong>languages i speak (fluentlyish):</strong><br>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
